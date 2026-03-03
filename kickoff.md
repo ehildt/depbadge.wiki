@@ -55,7 +55,7 @@ The same configuration pattern can be applied to `devDependencies` and `peerDepe
 
 ### GitHub Actions
 
-Here’s an example of how to set up depbadge with GitHub Actions:
+Example setup using GitHub Actions:
 
 ```yml
 name: DEPBADGE_CI
@@ -120,3 +120,9 @@ jobs:
 
 ### Npm
 
+Add the package and run it:
+
+```sh
+npm install @ehildt/depbadge
+npx depbadge
+```
